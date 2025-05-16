@@ -29,8 +29,9 @@ Avec ce plugin maven, on pourra utiliser les commandes suivantes :       
 `mvn checkstyle:check`
     
 Cette comande anaylyse et va compter les violations directement dans la console. Cela peut faire échouer la compilation (ce qu'on veut ici)
-mvn checkstyle:checkstyle
-la meme chose qu'au dessus sauf qu'ici ca va générer un reporting en forme de page html avec toutes les violations du projet. On doit lancer à la main la page HTML qui se trouve dans target/site/checkstyle.html
+`mvn checkstyle:checkstyle`
+
+la meme chose qu'au dessus sauf qu'ici ca va générer un reporting en forme de page html avec toutes les violations du projet. On doit lancer à la main la page HTML qui se trouve dans `target/site/checkstyle.html`
 
 Pour avoir ce dossier `site/` , il faut éxécuter la commande dans le terminal : 
 
