@@ -49,9 +49,9 @@ https://www.seas.upenn.edu/~cis1210/current/resources/guides/style-checker-setup
 
 ### VS CODE
 
-Installer l'extension [Checkstyle For Java](https://marketplace.visualstudio.com/items?itemName=shengchen.vscode-checkstyle)
-Ctrl+alt+P => Checkstyle: Set the Checkstyle Configuration Style
-Choisir /google_checks.xml
-Normalement c'est bon, vous êtes en accord avec le projet
+1. Installer l'extension [Checkstyle For Java](https://marketplace.visualstudio.com/items?itemName=shengchen.vscode-checkstyle)
+2. Ctrl+alt+P => Checkstyle: Set the Checkstyle Configuration Style
+3. Choisir /google_checks.xml
+4. Normalement c'est bon, vous êtes en accord avec le projet
 
 > source : https://github.com/redhat-developer/vscode-java/wiki/Formatter-settings
