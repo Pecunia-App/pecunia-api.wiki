@@ -23,7 +23,7 @@ Un plugin est disponible avec maven :
 
 Avec ce plugin on a notre disposition 16 commandes mais on va en utliser que quelques une normalement.
 
-mvn javadoc:javadoc va générer la documentation dans le dossier target/site encore
-mvn javadoc:fix  va formatter correctement les commentaires javadoc de notre projet (Attention ca affecte l'ENSEMBLE du projet)
+`mvn javadoc:javadoc` va générer la documentation dans le dossier target/site encore
+`mvn javadoc:fix`  va formatter correctement les commentaires javadoc de notre projet (Attention ca affecte l'ENSEMBLE du projet)
 
 A modifier dans le futur afin de lancer pendant la CI et éviter des duplications d'éxécution pour la phase de generate-ressources
